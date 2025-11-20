@@ -12,7 +12,9 @@ const _geistMono = Geist_Mono({ subsets: ['latin'] })
 export const metadata: Metadata = {
   title: 'TravelLog - Personal Travel Journal & Map Tracker',
   description: 'Record your trips, upload photos, and visualize visited locations on an interactive map',
-  
+  icons: {
+    icon:  '/placeholder.svg',
+  },
 }
 
 export default function RootLayout({
